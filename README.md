@@ -43,7 +43,7 @@ Container: Docker, Docker Compose
 
 ## 시스템 아키텍처
 
-(여기에 시스템 구성도를 이미지로 넣는다. 예: User -> Nginx -> Spring Boot -> DB/Redis/LLM)
+
 
 ## 주요 기능
 AI 영화 챗봇\
